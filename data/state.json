@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastMorningDate": "2026-12-05",
+  "lastMorningDate": "2026-12-06",
   "lastEveningDate": "2026-12-05",
   "seenPaperIds": [
     "2609.13243",
@@ -731,12 +731,19 @@
     "1uvtg4j",
     "tsnzzk",
     "1qz922m",
-    "xo511i"
+    "xo511i",
+    "ae5dbr",
+    "tmkuro",
+    "l4bi1h",
+    "83vrb2",
+    "1dlx32p",
+    "8vsqtq",
+    "1s8b75n"
   ],
   "completedAt": {},
   "morningSnapshot": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "openCount": 1
   },
-  "updatedAt": "2026-12-05T10:31:05.985Z"
+  "updatedAt": "2026-12-05T20:01:56.007Z"
 }
