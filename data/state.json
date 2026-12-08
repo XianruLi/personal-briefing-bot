@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lastMorningDate": "2026-12-08",
-  "lastEveningDate": "2026-12-07",
+  "lastEveningDate": "2026-12-08",
   "seenPaperIds": [
     "2609.13243",
     "2609.13270",
@@ -762,5 +762,5 @@
     "date": "2026-12-08",
     "openCount": 1
   },
-  "updatedAt": "2026-12-07T20:01:44.743Z"
+  "updatedAt": "2026-12-08T10:31:08.150Z"
 }
