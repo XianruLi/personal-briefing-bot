@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastMorningDate": "2026-12-18",
+  "lastMorningDate": "2026-12-19",
   "lastEveningDate": "2026-12-18",
   "seenPaperIds": [
     "2609.13243",
@@ -202,16 +202,12 @@
     "2612.23484",
     "2612.25167",
     "2612.25196",
-    "2612.25186"
+    "2612.25186",
+    "2612.28455",
+    "2612.27608",
+    "2612.27440"
   ],
   "seenNewsIds": [
-    "o7rcg4",
-    "35p8f",
-    "otuc67",
-    "12ivfrr",
-    "1nt6qyr",
-    "187cqw8",
-    "1t4tnwk",
     "8m1p5j",
     "123q9mc",
     "dkoep4",
@@ -804,12 +800,19 @@
     "1qh1ztr",
     "489hyq",
     "wsxo2p",
-    "9egty7"
+    "9egty7",
+    "g9yw6d",
+    "yk7o6e",
+    "s6gwqc",
+    "100gutx",
+    "124y6sl",
+    "1ls7si0",
+    "zh6svx"
   ],
   "completedAt": {},
   "morningSnapshot": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "openCount": 1
   },
-  "updatedAt": "2026-12-18T10:31:06.191Z"
+  "updatedAt": "2026-12-18T21:01:47.972Z"
 }
